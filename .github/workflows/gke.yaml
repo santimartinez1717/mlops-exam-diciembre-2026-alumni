@@ -47,7 +47,7 @@ jobs:
       - name: Trivy Scan for API Image
         uses: aquasecurity/trivy-action@master
         with:
-          image-ref: ${{ env.docker push ${{ env.IMAGE_WEB }} }}
+          image-ref: ${{ env.docker push ${{ env.IMAGE_API }} }}
           ignore-unfixed: true
           exit-code: '1'
           severity: "HIGH"
