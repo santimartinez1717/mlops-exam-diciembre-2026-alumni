@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: mlops-exam-api-deployment
+  name: mlops-api-deployment
   labels:
     app: mlops-exam-api
 spec:
